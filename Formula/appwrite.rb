@@ -32,21 +32,21 @@ class Appwrite < Formula
   # Release automation injects per-target SHA256 values when publishing binaries.
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/appwrite/sdk-for-cli/releases/download/28.18.0/appwrite-cli-darwin-arm64"
-      sha256 "016e5c76562266069be255207164d678e9ed08a1104869101974e0acef3e9550"
+      url "https://github.com/appwrite/sdk-for-cli/releases/download/28.18.1/appwrite-cli-darwin-arm64"
+      sha256 "ee21a301857c086e9cee97444314327a0c638ce57eeec635ead248711d18254c"
     else
-      url "https://github.com/appwrite/sdk-for-cli/releases/download/28.18.0/appwrite-cli-darwin-x64"
-      sha256 "0426050785709c3a95929448cd6bbe0267e937fac0d397210dda23ebf3d98efa"
+      url "https://github.com/appwrite/sdk-for-cli/releases/download/28.18.1/appwrite-cli-darwin-x64"
+      sha256 "67fbd0b20481f02c82087049dba221ac69d7a897421453112ff3f2660b33e541"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/appwrite/sdk-for-cli/releases/download/28.18.0/appwrite-cli-linux-arm64"
-      sha256 "35a9aaf3c88ac53fac128e4713718d93c1f1961525274af478a9e8659ec5876a"
+      url "https://github.com/appwrite/sdk-for-cli/releases/download/28.18.1/appwrite-cli-linux-arm64"
+      sha256 "a1e4c5f37e054f0af36e8fbae72f994c1de4dae981b4b66fbb05fd8f4693d542"
     else
-      url "https://github.com/appwrite/sdk-for-cli/releases/download/28.18.0/appwrite-cli-linux-x64"
-      sha256 "fbef97e4161fedfc9e427e3dda867699cb5314186d280202895b6cc13b0626dd"
+      url "https://github.com/appwrite/sdk-for-cli/releases/download/28.18.1/appwrite-cli-linux-x64"
+      sha256 "e3f71eaa9d92453ae38e7c860859cac5cf8f88b7d362e3c68c87013c93427c7a"
     end
   end
 
